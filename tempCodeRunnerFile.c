@@ -1,0 +1,1 @@
+fprintf(ftr,"%c","M");
